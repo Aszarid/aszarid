@@ -25,4 +25,4 @@ An extroverted, imaginative, and creative person; a person who really likes Geek
 
 ![Discord](https://img.shields.io/badge/Discord:dnchz05-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
 [![Gmail](https://img.shields.io/badge/-daniel.aszaworks@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:daniel.aszaworks@gmail.c)](mailto:daniel.aszaworks@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-alejandro-de-martini-roa-172893355/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-de-martini-172893355/)
